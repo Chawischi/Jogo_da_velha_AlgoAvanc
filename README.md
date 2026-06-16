@@ -1,4 +1,4 @@
-##Alunos
+## Alunos
 - Eric Gabriel Caetano
 - Felipe da Silva Chawischi
 - Gabriel Felipe Alves Bandoch
