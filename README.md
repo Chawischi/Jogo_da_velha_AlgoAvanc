@@ -1,3 +1,9 @@
+##Alunos
+- Eric Gabriel Caetano
+- Felipe da Silva Chawischi
+- Gabriel Felipe Alves Bandoch
+- João Guilherme Tamanini Dalmarco
+
 # Jogo da Velha — Explicação das Abordagens
 
 ---
